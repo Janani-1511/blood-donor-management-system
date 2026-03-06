@@ -1,0 +1,83 @@
+body{
+font-family:Arial;
+background:linear-gradient(120deg,#ff4b2b,#ff416c);
+color:white;
+text-align:center;
+}
+
+h1{
+margin-top:40px;
+}
+
+.menu{
+margin-top:50px;
+}
+
+.btn{
+padding:15px 30px;
+margin:20px;
+text-decoration:none;
+color:white;
+font-size:18px;
+border-radius:10px;
+}
+
+.red{background:#ff3b3b;}
+.blue{background:#007bff;}
+.green{background:#28a745;}
+
+table{
+margin:auto;
+margin-top:30px;
+background:white;
+color:black;
+border-collapse:collapse;
+}
+
+th,td{
+padding:10px 20px;
+border:1px solid #ddd;
+}
+
+form input{
+padding:10px;
+margin:5px;
+border-radius:5px;
+border:none;
+}
+
+button{
+background:#ff416c;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+.navbar{
+background:#222;
+padding:15px;
+}
+
+.navbar a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-size:18px;
+}
+
+.navbar a:hover{
+color:#ff4b2b;
+}
+.delete-btn{
+background:#ff3b3b;
+color:white;
+padding:6px 12px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.delete-btn:hover{
+background:#cc0000;
+}

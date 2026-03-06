@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Donor Table</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+  <a href="/">Home</a>
+  <a href="/donor">Donors</a>
+  <a href="/hospital">Hospitals</a>
+  <a href="/donation">Donations</a>
+</div>
+
+<h2>Add Donor</h2>
+
+<form method="POST">
+
+<input name="name" placeholder="Name">
+<input name="phone" placeholder="Phone">
+<input name="blood" placeholder="Blood Group">
+<input name="city" placeholder="City">
+<input name="district" placeholder="District">
+
+<button>Add Donor</button>
+
+</form>
+
+<h3>All Donors</h3>
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Phone</th>
+<th>Blood</th>
+<th>City</th>
+<th>District</th>
+<th>Action</th>
+</tr>
+
+{% for d in donors %}
+
+<tr>
+<td>{{d[1]}}</td>
+<td>{{d[2]}}</td>
+<td>{{d[3]}}</td>
+<td>{{d[4]}}</td>
+<td>{{d[5]}}</td>
+
+<td>
+<a href="/delete_donor/{{d[0]}}" class="delete-btn">Delete</a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>

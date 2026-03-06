@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hospital Table</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+  <a href="/">Home</a>
+  <a href="/donor">Donors</a>
+  <a href="/hospital">Hospitals</a>
+  <a href="/donation">Donations</a>
+</div>
+
+<h2>Add Hospital Collection</h2>
+
+<form method="POST">
+
+<input name="hospital" placeholder="Hospital Name">
+<input name="blood" placeholder="Blood Group">
+<input name="units" placeholder="Blood Units">
+<input name="donor" placeholder="Donor Name">
+<input name="phone" placeholder="Phone">
+
+<button>Add Data</button>
+
+</form>
+
+<h3>All Hospitals</h3>
+
+<table>
+
+<tr>
+<th>Hospital</th>
+<th>Blood Group</th>
+<th>Units</th>
+<th>Donor</th>
+<th>Phone</th>
+</tr>
+
+{% for h in hospitals %}
+
+<tr>
+<td>{{h[1]}}</td>
+<td>{{h[2]}}</td>
+<td>{{h[3]}}</td>
+<td>{{h[4]}}</td>
+<td>{{h[5]}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Donation Summary</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+  <a href="/">Home</a>
+  <a href="/donor">Donors</a>
+  <a href="/hospital">Hospitals</a>
+  <a href="/donation">Donations</a>
+</div>
+
+<h2>Donation Summary</h2>
+
+<table>
+
+<tr>
+<th>Donor Name</th>
+<th>Hospital</th>
+<th>Blood Group</th>
+<th>Units</th>
+</tr>
+
+{% for d in donations %}
+
+<tr>
+<td>{{d[1]}}</td>
+<td>{{d[2]}}</td>
+<td>{{d[3]}}</td>
+<td>{{d[4]}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>
